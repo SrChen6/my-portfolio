@@ -123,6 +123,21 @@ img { max-width: 100%; }
 .facts dd { margin: 2px 0 0; }
 @media (max-width: 800px) { .about { grid-template-columns: 1fr; gap: 36px; } }
 
+/* ============ Experience timeline ============ */
+.timeline { list-style: none; margin: 0; padding: 0 0 0 24px; border-left: 1px solid var(--border); display: grid; gap: 40px; }
+.timeline__item { position: relative; }
+.timeline__item::before {
+  content: ""; position: absolute; left: -29px; top: 9px;
+  width: 9px; height: 9px; border-radius: 50%; background: var(--accent);
+  box-shadow: 0 0 0 4px var(--bg);
+}
+.timeline__head { display: flex; justify-content: space-between; align-items: baseline; gap: 4px 20px; flex-wrap: wrap; }
+.timeline__head h3 { margin: 0; font-size: 1.08rem; font-weight: 600; }
+.timeline__org { color: var(--muted); font-weight: 400; }
+.timeline__date { color: var(--cool); font-size: .85rem; white-space: nowrap; }
+.timeline__item > ul:not(.tags) { margin: 10px 0 14px; padding-left: 18px; color: var(--muted); font-size: .95rem; }
+.timeline__item > ul:not(.tags) li::marker { color: var(--accent); }
+
 /* ============ Projects ============ */
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 20px; }
 .card {
@@ -135,6 +150,12 @@ a.card:hover { border-color: rgba(var(--cool-rgb), .45); }
 .card__arrow { color: var(--muted); transition: color .2s; }
 a.card:hover .card__arrow { color: var(--accent); }
 .card p { color: var(--muted); margin: 0 0 18px; font-size: .93rem; flex: 1; }
+.card__badge {
+  align-self: flex-start; margin: 0 0 12px; padding: 2px 9px; border-radius: 6px;
+  font-size: .75rem; font-weight: 500; color: var(--accent);
+  background: rgba(245, 154, 74, .08); border: 1px solid rgba(245, 154, 74, .3);
+}
+.section__note { color: var(--muted); font-size: .9rem; margin: 28px 0 0; }
 .card--placeholder { border-style: dashed; background: transparent; }
 .card--placeholder p { margin: 0; }
 .tags { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 6px; font-size: .78rem; }
@@ -142,6 +163,7 @@ a.card:hover .card__arrow { color: var(--accent); }
 
 /* ============ Skills & hobbies ============ */
 .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 36px; }
+.skills--four { grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 32px; }
 .skills h3 { margin: 0 0 8px; font-size: 1rem; font-weight: 600; }
 .skills p { margin: 0; color: var(--muted); font-size: .95rem; }
 

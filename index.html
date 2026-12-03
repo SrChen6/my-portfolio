@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Haokang Chen — Physics Engineering & Data Science</title>
-  <meta name="description" content="Portfolio of Haokang Chen, Physics Engineering and Data Science student at CFIS (UPC).">
+  <title>Haokang Chen — Engineering Physics & Data Science</title>
+  <meta name="description" content="Portfolio of Haokang Chen, Engineering Physics and Data Science student at CFIS (UPC), with industry experience optimizing AI kernels.">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,6 +20,7 @@
     </button>
     <nav class="nav__links" id="navLinks">
       <a href="#about">About</a>
+      <a href="#experience">Experience</a>
       <a href="#projects">Projects</a>
       <a href="#skills">Skills</a>
       <a href="#hobbies">Hobbies</a>
@@ -32,9 +33,10 @@
     <section class="hero">
       <canvas id="field" aria-hidden="true"></canvas>
       <div class="hero__content">
-        <p class="eyebrow"><span>Physics Engineering &amp; Data Science</span> · <span>CFIS — UPC</span></p>
+        <p class="eyebrow"><span>Engineering Physics &amp; Data Science</span> · <span>CFIS — UPC</span></p>
         <h1>Haokang Chen</h1>
         <p class="hero__lead">
+          Engineering Physics and Data Science student with industry experience optimizing AI.
           I like turning equations and messy data into things you can see and play with.
         </p>
         <div class="hero__cta">
@@ -50,63 +52,161 @@
       <div class="about reveal">
         <div class="about__text">
           <p>
-            I'm a student in the <strong>CFIS</strong> double-degree programme at the Universitat Politècnica de Catalunya,
-            combining <strong>Physics Engineering</strong> with <strong>Data Science</strong>.
+            I'm studying the <strong>CFIS</strong> double degree at the Universitat Politècnica de Catalunya,
+            combining <strong>Engineering Physics</strong> with <strong>Data Science &amp; Engineering</strong>.
+            Before university I took the International Baccalaureate (HL Physics, HL Mathematics, HL English)
+            and graduated with honours.
           </p>
           <p>
-            On the physics side I work on electromagnetism, transmission lines and optics; on the data side,
-            machine learning, computer vision and statistical modelling. What excites me most is where the two meet:
-            physics-informed models, simulations and visualizations that make complex systems intuitive.
+            On the physics side I've worked on thermodynamics, electromagnetism, biophysics, quantum physics and signal theory;
+            on the data side, machine learning, mathematical optimization, databases and algorithms.
+            In summer 2026 I brought both together at <strong>Semidynamics</strong>, writing and optimizing
+            RISC-V vector kernels for AI workloads.
           </p>
-          <!-- TODO: add a sentence about what you're looking for (internships, research, ...) -->
+          <p>
+            What excites me most is where the two meet: physics-informed models, efficient AI, and applications
+            to medicine and biology.
+          </p>
         </div>
         <dl class="facts">
           <div><dt>Programme</dt><dd>CFIS double degree, UPC</dd></div>
-          <div><dt>Degrees</dt><dd>Physics Engineering · Data Science</dd></div>
+          <div><dt>Degrees</dt><dd>Engineering Physics · Data Science &amp; Engineering</dd></div>
+          <div><dt>Graduation</dt><dd>Feb 2028 (expected)</dd></div>
           <div><dt>Based in</dt><dd>Barcelona</dd></div>
+          <div><dt>Languages</dt><dd>Spanish · Catalan · Chinese · English</dd></div>
         </dl>
       </div>
+    </section>
+
+    <!-- ===== Experience ===== -->
+    <section class="section" id="experience">
+      <h2 class="section__title reveal">Experience</h2>
+      <ol class="timeline">
+        <li class="timeline__item reveal">
+          <div class="timeline__head">
+            <h3>RISC-V AI Kernel Development Intern <span class="timeline__org">· Semidynamics</span></h3>
+            <span class="timeline__date">Jun – Aug 2026</span>
+          </div>
+          <ul>
+            <li>Implemented and optimized C/C++ kernels for AI workloads (GEMM, convolution, softmax) using RISC-V vector intrinsics.</li>
+            <li>Benchmarked kernels to validate and accelerate the company's AI hardware.</li>
+          </ul>
+          <ul class="tags"><li>C</li><li>C++</li><li>RISC-V vector</li><li>Benchmarking</li></ul>
+        </li>
+        <li class="timeline__item reveal">
+          <div class="timeline__head">
+            <h3>Peer Mentor for First-Year Students <span class="timeline__org">· CFIS, UPC</span></h3>
+            <span class="timeline__date">Sep 2026 – Jun 2027</span>
+          </div>
+          <ul>
+            <li>Mentoring two first-year students through their move to university, with two weekly sessions on study planning, exam preparation and the course load.</li>
+            <li>Working through first-year subjects with them, explaining concepts and solving problems together.</li>
+          </ul>
+        </li>
+        <li class="timeline__item reveal">
+          <div class="timeline__head">
+            <h3>Double Bachelor's Degree <span class="timeline__org">· UPC — CFIS</span></h3>
+            <span class="timeline__date">Sep 2023 – Feb 2028</span>
+          </div>
+          <ul>
+            <li>Engineering Physics and Data Science &amp; Engineering, in the CFIS interdisciplinary excellence programme.</li>
+          </ul>
+        </li>
+        <li class="timeline__item reveal">
+          <div class="timeline__head">
+            <h3>International Baccalaureate Diploma <span class="timeline__org">· Girona</span></h3>
+            <span class="timeline__date">Sep 2021 – Jun 2023</span>
+          </div>
+          <ul>
+            <li>HL Physics, HL Mathematics: Analysis and Approaches, HL English. Graduated with honours: 13.41/14 on the Spanish university-access scale.</li>
+          </ul>
+        </li>
+      </ol>
     </section>
 
     <!-- ===== Projects ===== -->
     <section class="section" id="projects">
       <h2 class="section__title reveal">Projects</h2>
-      <!-- To add a project, copy one of the <article class="card"> blocks -->
+      <!-- To add a project, copy one of the card blocks: <a class="card"> with a link, <article class="card"> without -->
       <div class="grid">
-        <a class="card reveal" href="https://github.com/SrChen6" target="_blank" rel="noopener">
-          <h3>Customer Churn Prediction <span class="card__arrow" aria-hidden="true">↗</span></h3>
-          <p>End-to-end ML pipeline: feature engineering, model selection and evaluation to predict which customers will leave.</p>
-          <ul class="tags"><li>Python</li><li>scikit-learn</li><li>pandas</li></ul>
+        <a class="card reveal" href="https://github.com/Sigkaio636/Santolina_tutor" target="_blank" rel="noopener">
+          <span class="card__badge">Datathon FME 2026 · 2nd place</span>
+          <h3>Offline Math Tutor on Arduino UNO Q <span class="card__arrow" aria-hidden="true">↗</span></h3>
+          <p>Team project for Qualcomm's "Math on the Edge" challenge. A small language model runs fully offline on an Arduino UNO Q and guides secondary-school students through Cangur problems with hints instead of answers, while a teacher app collects each student's progress from the boards.</p>
+          <ul class="tags"><li>Python</li><li>llama.cpp</li><li>Edge AI</li></ul>
         </a>
 
-        <a class="card reveal" href="https://github.com/SrChen6" target="_blank" rel="noopener">
-          <h3>Housing Data EDA <span class="card__arrow" aria-hidden="true">↗</span></h3>
-          <p>Exploratory analysis of housing prices with interactive Plotly visualizations to surface what really drives value.</p>
-          <ul class="tags"><li>Python</li><li>Plotly</li><li>EDA</li></ul>
-        </a>
-
-        <article class="card card--placeholder reveal">
-          <h3>More coming soon</h3>
-          <p>Next up: a transmission-line or optics simulation.</p>
+        <article class="card reveal">
+          <span class="card__badge">With Hospital Sant Joan de Déu</span>
+          <h3>Fetal Distress Prediction</h3>
+          <p>A model that predicts fetal distress during labour from the hospital's cardiotocography and maternal clinical data, built by a nine-person Agile team over one semester.</p>
+          <ul class="tags"><li>Python</li><li>Machine learning</li><li>Agile</li></ul>
         </article>
+
+        <article class="card reveal">
+          <h3>Geometry Dash RL Agent</h3>
+          <p>A C++ game mod streams the game state over a local socket to a Gymnasium environment, where a PPO agent with a CNN policy learns, frame by frame, when to jump. Includes a built-in simulator for fast training without the game.</p>
+          <ul class="tags"><li>Python</li><li>C++</li><li>PyTorch</li><li>Stable-Baselines3</li></ul>
+        </article>
+
+        <a class="card reveal" href="https://github.com/SrChen6/Quantum-Tunneling-in-Biology" target="_blank" rel="noopener">
+          <h3>Quantum Tunneling in Biology <span class="card__arrow" aria-hidden="true">↗</span></h3>
+          <p>Co-authored 15-page review of quantum effects in photosynthesis, DNA mutation and enzyme catalysis, analysing open-quantum-system models of proton tunnelling (Lindblad, Caldeira–Leggett) and kinetic isotope effects that classical transition state theory can't explain.</p>
+          <ul class="tags"><li>Quantum physics</li><li>Biophysics</li><li>Review</li></ul>
+        </a>
+
+        <a class="card reveal" href="https://github.com/SrChen6/uo_nn" target="_blank" rel="noopener">
+          <h3>Neural Network Training via Unconstrained Optimization <span class="card__arrow" aria-hidden="true">↗</span></h3>
+          <p>Trained a single-layer neural network with gradient, quasi-Newton (BFGS) and stochastic gradient methods, comparing accuracy, iterations and runtime across regularization strengths.</p>
+          <ul class="tags"><li>MATLAB</li><li>R</li><li>Optimization</li></ul>
+        </a>
+
+        <a class="card reveal" href="https://github.com/SrChen6/Income_TS" target="_blank" rel="noopener">
+          <h3>Income Analysis for a Local Business <span class="card__arrow" aria-hidden="true">↗</span></h3>
+          <p>Analyzed a year of a business's income with time-series techniques (seasonal decomposition, ARIMA, …) to identify trends and seasonal patterns.</p>
+          <ul class="tags"><li>Python</li><li>Time series</li></ul>
+        </a>
+
+        <article class="card reveal">
+          <h3>Invoice Automation for a Local Business</h3>
+          <p>Replaced a manual invoicing workflow with a local database and Python scripts that generate and send client invoices, which I designed and maintain.</p>
+          <ul class="tags"><li>Python</li><li>Databases</li><li>Automation</li></ul>
+        </article>
+
+        <a class="card reveal" href="https://github.com/SrChen6/AA1-Competition" target="_blank" rel="noopener">
+          <h3>Liver Disease Prediction (Kaggle) <span class="card__arrow" aria-hidden="true">↗</span></h3>
+          <p>Trained and compared classification models to predict liver disease from clinical metrics.</p>
+          <ul class="tags"><li>Python</li><li>Jupyter</li><li>Classification</li></ul>
+        </a>
+
+        <a class="card reveal" href="https://github.com/SrChen6/BDA_Project1" target="_blank" rel="noopener">
+          <h3>Flight Data Warehouse <span class="card__arrow" aria-hidden="true">↗</span></h3>
+          <p>Designed a data warehouse and ETL pipelines over a large aircraft and flight database to speed up analytical queries.</p>
+          <ul class="tags"><li>SQL</li><li>ETL</li><li>Data warehousing</li></ul>
+        </a>
       </div>
+      <p class="section__note reveal">Also took part in Datathon FME 2024 and 2025, the data-science hackathon of UPC's School of Mathematics and Statistics.</p>
     </section>
 
     <!-- ===== Skills ===== -->
     <section class="section" id="skills">
       <h2 class="section__title reveal">Skills</h2>
-      <div class="skills reveal">
+      <div class="skills skills--four reveal">
         <div>
           <h3>Programming</h3>
-          <p>Python, C++, SQL, MATLAB</p>
+          <p>Python, C++, C, SQL, R, MATLAB, AMPL</p>
         </div>
         <div>
           <h3>Data &amp; ML</h3>
-          <p>NumPy, pandas, scikit-learn, PyTorch, Plotly, Matplotlib, OpenCV, Jupyter</p>
+          <p>NumPy, pandas, scikit-learn, PyTorch, Stable-Baselines3, llama.cpp, NetworkX, Jupyter</p>
         </div>
         <div>
-          <h3>Physics &amp; tools</h3>
-          <p>Electromagnetism, optics, numerical methods, LaTeX / Typst, Git, Linux, Quarto</p>
+          <h3>Systems &amp; tools</h3>
+          <p>RISC-V vector intrinsics, Git, Linux, LaTeX / Typst</p>
+        </div>
+        <div>
+          <h3>Languages</h3>
+          <p>Spanish (native), Catalan (native), Chinese (fluent), English (C1 Cambridge)</p>
         </div>
       </div>
     </section>
@@ -114,11 +214,10 @@
     <!-- ===== Hobbies ===== -->
     <section class="section" id="hobbies">
       <h2 class="section__title reveal">Off the clock</h2>
-      <!-- TODO: replace these with your real hobbies -->
       <div class="skills reveal">
-        <div><h3>Hobby one</h3><p>Write a line about it.</p></div>
-        <div><h3>Hobby two</h3><p>Write a line about it.</p></div>
-        <div><h3>Hobby three</h3><p>Write a line about it.</p></div>
+        <div><h3>Guitar</h3><p>Learning songs and the theory behind them. I even built a small browser app to practise with.</p></div>
+        <div><h3>Climbing</h3><p>Bouldering and board climbing.</p></div>
+        <div><h3>Chinese</h3><p>Keeping my Chinese sharp by reading and learning new characters.</p></div>
       </div>
     </section>
 
@@ -129,10 +228,9 @@
         Open to internships, research collaborations, or just a chat about physics and data.
       </p>
       <div class="contact__links reveal">
-        <a class="btn btn--primary" href="https://github.com/SrChen6" target="_blank" rel="noopener">GitHub</a>
-        <!-- TODO: put your public email / LinkedIn here -->
-        <a class="btn btn--ghost" href="mailto:you@example.com">Email</a>
-        <a class="btn btn--ghost" href="#" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn--primary" href="mailto:haokangchen6@gmail.com">Email</a>
+        <a class="btn btn--ghost" href="https://www.linkedin.com/in/haokang-chen/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn--ghost" href="https://github.com/SrChen6" target="_blank" rel="noopener">GitHub</a>
       </div>
     </section>
   </main>
